@@ -26,4 +26,3 @@
 - [アニメーション作成時の注意点](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#warning_about_data)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/#inquiry)
-- <a href="https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
