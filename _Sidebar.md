@@ -1,6 +1,6 @@
 ### はじめに
 - [ライセンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/blob/master/LICENSE)
-- [対応しているUE4のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#supported_ue4_version)
+- [対応しているUE4のバージョン](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/blob/master/README.md)
 
 ### アップデート
 - [更新履歴master](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/commits/master)
