@@ -101,7 +101,7 @@ https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCod
 - `samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
 
 ## <a name="notice">ご注意
-
+### 使用可能なアトリビュートについて  
 SpriteStudio上で使用できるアトリビュートだけ表示するには、リポジトリの直下に含まれる「plugins」フォルダを「マイドキュメント\SpriteStudio」にコピーしてください。  
 プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
 - SS6PlayerForUnrealEngine4
