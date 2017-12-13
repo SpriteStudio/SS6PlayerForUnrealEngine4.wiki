@@ -25,10 +25,12 @@ SS6PlayerForUE4 Ver1.0.0ではSpriteStudio6.0で搭載されたマスク、メ�
   
 ## <a name="tutorial">チュートリアル
 
-導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
-
-<a href="http://historia.co.jp/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>  
-<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">SpriteStudioの記事一覧  </a>
+導入手順から、基本的な使い方、まで一通りの情報が下記のリンク先に詳しく書かれています。  
+- [SS6PlayerForUE4の導入方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
+- [Blueprintのリファレンス](http://historia.co.jp/archives/1652/)  
+- [SsPlayerコンポーネントのリファレンス(http://historia.co.jp/archives/1648/)  
+- [Actorからの基本的な使用方法](http://historia.co.jp/archives/1639/)  
+- <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事一覧  </a>
 
 ※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
 ※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
