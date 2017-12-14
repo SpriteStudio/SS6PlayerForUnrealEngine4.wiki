@@ -111,7 +111,7 @@ SpriteStudio上で使用できるアトリビュートだけ表示するには�
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 
  - 制限について  
-[こちらのページを参照してください。■TIPS/制限事項](http://historia.co.jp/spritestudio/9)
+[こちらのページを参照してください。■TIPS/制限事項](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/TIPS-%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 
 ## <a name="inquiry">お問い合わせ
 
