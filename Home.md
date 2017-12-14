@@ -111,7 +111,6 @@ SpriteStudio上で使用できるアトリビュートだけ表示するには�
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 
  - 制限について  
-### ※リンクきれているので新規にページを作成する  
 [こちらのページを参照してください。■TIPS/制限事項](http://historia.co.jp/spritestudio/9)
 
 ## <a name="inquiry">お問い合わせ
