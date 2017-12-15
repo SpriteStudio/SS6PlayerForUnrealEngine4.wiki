@@ -2,7 +2,7 @@
 SpriteStudioプラグインについてはコチラ、SpriteStudio本体についてはコチラをご覧下さい。
 
 # Play / Play by Index
-8_1_play
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_1_play.png)
 
 アニメーションの再生を行います。
 Play はアニメーション名，Play by Index はインデックスで指定します。
@@ -10,38 +10,38 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 ループ回数分の再生を終了した場合、アニメーションの最終フレームの状態で停止します。
 
 # Get Playing Animation Name / Get Playing Animation Index
-8_2_getplayinganimationname
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_2_getplayinganimationname.png)
 現在再生中の アニメーション名 / インデックス を取得します。
  
 
 #Pause / Resume
-8_3_pause_resume
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_3_pause_resume.png)
 各種設定を維持したまま、アニメーションを 一時停止/再開 します。
 
  
 
 #Is Playing
-8_4_isplaying
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_4_isplaying.png)
 現在、アニメーションを再生中かどうかを取得します。
 
  
 
 # Get Num Anim Packs / Get Num Animations / Get Num Animations by Index
-8_5_getnumanimpacks
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_5_getnumanimpacks.png)
 
 セットされているSsProjectアセットに含まれているアニメーション数を取得します。
 
  
 
 # Get Play Frame / Set Play Frame
-8_6_getplayframe
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_6_getplayframe.png)
 
 現在のフレームを 取得 / 設定 します。
 
  
 
 # Get Loop Count / Set Loop Count
-8_7_getloopcount
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_7_getloopcount.png)
 
 残りループ数を 取得 / 設定 します。
 
@@ -50,7 +50,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
  
 
 # Is Round Trip / Set Round Trip
-8_8_isroundtrip
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_8_isroundtrip.png)
 
 往復再生するかどうかを 取得 / 設定 します。
 
@@ -59,7 +59,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
  
 
 # Get Play Rate / Set Play Rate
-8_9_getplayrate
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_9_getplayrate.png)
 
 再生速度を 取得 / 設定 します。
 
@@ -68,7 +68,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
  
 
 # Get Flip H / Set Flip H / Get Flip V / Set Flip V
-8_10_getfliph
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_10_getfliph.png)
 
 水平/垂直反転状態を 取得 / 設定 します。
 
@@ -77,21 +77,21 @@ Hが水平、Vが垂直です。
  
 
 # Add Texture Replacement / Add Texture Replacement by Index
-8_11_addtexturereplacement
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_11_addtexturereplacement.png)
 
 特定のパーツに対して、テクスチャの入れ替え登録を行います。
 
  
 
 # Remove Texture Replacement / Remove Texture Replacement by Index / Remove Texture Replacement All
-8_12_removetexturereplacement
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_12_removetexturereplacement.png)
 
 パーツに対するテクスチャ入れ替え登録を解除します。
 
  
 
 # Update Player
-8_13_updateplayer
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_13_updateplayer.png)
 
 １フレーム分のアニメーションの更新を行います。
 
@@ -100,30 +100,28 @@ Hが水平、Vが垂直です。
  
 
 # Get Render Target
-8_13_getrendertarget
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_13_getrendertarget.png)
 
 描画モードが OffScreenPlane か OffScreenOnly の場合に、レンダーターゲットテクスチャを取得します。
 
  
 
 # Get Part Color Label / Get Part Color Label by Index
-GetPartColorLabel
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/GetPartColorLabel.png)
 
 指定したパーツのカラーラベルを取得します。
-※ カラーラベルはSpriteStudio5.6.0で追加された機能です。
-※ この機能は「v1.1.0_UE4.10_SS5.6.0」以降で使用可能です。
 
  
 
 # On Ss End Play
-8_14_onssendplay
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_14_onssendplay.png)
 
 アニメーションの再生終了時に呼び出されるイベントです。
 
  
 
 # On Ss User Data
-8_15_onssuserdata
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_15_onssuserdata.png)
 
 アニメーションに設定されたユーザーデータのキーフレームが再生された際に呼び出されるイベントです。
 
@@ -132,7 +130,7 @@ User Data 構造体を Break すると、個々の要素にアクセス出来ま
  
 
 # SpawnSsPlayerAtLocation / SpawnSsPlayerAtLocationByIndex
-8_16_spawnssplayeratlocation
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_16_spawnssplayeratlocation.png)
 
 指定したアニメーションをセットしたSsPlayerActorを生成し、アニメーションを単発再生します。主にエフェクト等の用途での使用を想定しています。
 
