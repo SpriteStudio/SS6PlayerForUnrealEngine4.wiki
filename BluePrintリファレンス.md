@@ -12,11 +12,11 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_2_getplayinganimationname.png)  
 現在再生中の アニメーション名 / インデックス を取得します。  
 
-#Pause / Resume
+# Pause / Resume
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_3_pause_resume.png)  
 各種設定を維持したまま、アニメーションを 一時停止/再開 します。  
 
-#Is Playing
+# Is Playing
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_4_isplaying.png)  
 現在、アニメーションを再生中かどうかを取得します。  
 
