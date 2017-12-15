@@ -26,11 +26,10 @@ SS6PlayerForUE4 Ver1.0.0ではSpriteStudio6.0で搭載されたマスク、メ�
 ## <a name="tutorial">チュートリアル
 
 導入手順から、基本的な使い方、まで一通りの情報が下記のリンク先に詳しく書かれています。  
-- [SS6PlayerForUE4の導入方法](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
-- [Blueprintのリファレンス](http://historia.co.jp/archives/1652/)  
-- [SsPlayerコンポーネントのリファレンス](http://historia.co.jp/archives/1648/)  
-- [Actorからの基本的な使用方法](http://historia.co.jp/archives/1639/)  
-- <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事一覧  </a>
+- [SS5PlayerForUE4の導入方法(SS6Pも同様です)](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
+- [Blueprintのリファレンス](http://historia.co.jp/spritestudio/8/)  
+- [SsPlayerコンポーネントのリファレンス](http://historia.co.jp/spritestudio/7/)  
+- [ヒストリア様のSpriteStudio記事一覧(SS5Pの情報ですが参考になります)](http://historia.co.jp/spritestudio/)  </a>
 - 既存プロジェクトのSS5PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
 - [再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
   
@@ -111,7 +110,7 @@ SpriteStudio上で使用できるアトリビュートだけ表示するには�
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 
  - 制限について  
-[こちらのページを参照してください。■TIPS/制限事項](http://historia.co.jp/spritestudio/9)
+[こちらのページを参照してください。■TIPS/制限事項](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/TIPS-%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 
 ## <a name="inquiry">お問い合わせ
 

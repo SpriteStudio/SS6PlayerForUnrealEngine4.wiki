@@ -55,7 +55,8 @@ UE4のPC上でのデフォルトはHDR環境となります。
 Actorの配置は正常に行え、ゲームを「Play」すると再生されるのだけれど、エディタ上でだけアニメーションが再生されない場合、ビューポートの「Realtime」設定を確認して下さい。  
 SsPlayerを正常にプレビューするためには、「Realtime」の設定がONになっている必要があります。  
 ビューポート左上の▼から、下記の画像のチェックボックスを確認して下さい。  
-画像  
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/ss_realtime.png)  
+  
   
 # 全角文字の使用について
 アニメーション名，セル名，パーツ名等には、原則として半角英数で名前をつけて下さい。  
