@@ -10,7 +10,7 @@ SsPlayerComponentでは、SkeletalMesh等と同様に、アニメーションの
   
 # ガンマ補正による色の変化について
 UE4では画面全体に常にガンマ補正が適用されるため、厳密に元のアニメーションと同じRGB値にはなりません。  
-ガンマ補正の影響を無視したい場合は、DefaultEngine.ini に下記の記述を追加したうえで、使用するテクスチャの「sRGB」プロパティをOFFにすることで、ガンマ補正の影響を無効化することが出来ます。  
+ガンマ補正の影響を無視したい場合は、「Window -> Developer Tools -> Debug Tools」を使用するか、DefaultEngine.ini に下記の記述を追加したうえで、使用するテクスチャの「sRGB」プロパティをOFFにすることで、ガンマ補正の影響を無効化することが出来ます。  
 ```
 [/Script/Engine.Engine]
 DisplayGamma=1.0
