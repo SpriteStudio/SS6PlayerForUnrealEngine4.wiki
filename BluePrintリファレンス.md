@@ -1,5 +1,4 @@
 このページは、SsPlayerコンポーネント/ウィジェットの、BluePrint関数リファレンスです。  
-SpriteStudioプラグインについてはコチラ、SpriteStudio本体についてはコチラをご覧下さい。  
 
 # Play / Play by Index
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_1_play.png)  
