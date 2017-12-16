@@ -1,5 +1,4 @@
 このページは、SsPlayerコンポーネント及びウィジェットのプロパティ一覧です。  
-SpriteStudioプラグインについてはコチラ、SpriteStudio本体についてはコチラをご覧下さい。  
 Detailsウィンドウ上で、カテゴリが３つに分かれていますので注意して下さい。  
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/7_1.png)   
   
@@ -47,7 +46,7 @@ ONにすると、自動再生の際に垂直方向に反転します。
 
 # Sprite Studio Render Settings
 ## Render Mode
-描画モードを設定します。ウィジェットでは選択出来ず、専用のオフスクリーンレンダリングに固定されます。  
+描画モードを設定します。  
 
 ## Default (SsPlayerComponentのみ)
 デフォルトの描画モードです。通常はこのモードを使用して下さい。  
@@ -55,7 +54,7 @@ ONにすると、自動再生の際に垂直方向に反転します。
 
 ## OffScreenPlane (SsPlayerComponentのみ)
 一旦オフスクリーンレンダリングし、そのレンダーターゲットを板ポリに貼り付けて描画します。  
-オフスクリーンレンダリングを行うため、アルファブレンドモードの Mul/Add/Sub には対応していません。全て Mix として描画されます。  
+オフスクリーンレンダリングを行うため、Mix以外のアルファブレンドモードには対応していません。全て Mix として描画されます。  
 制限があるうえにDefaultに比べて処理が重くなってしまいますが、板ポリに貼り付ける際のマテリアルをカスタムすることが出来るため、UE4のマテリアルを利用した特殊なエフェクトを実装することが出来ます。  
 
 ## OffScreenOnly (SsPlayerComponentのみ)
@@ -96,5 +95,3 @@ UnrealUnit / Pixel
 ## Ignore Clip Rect (SsPlayerWidgetのみ)
 ONにすると、描画基準枠外のパーツも描画します。  
 
-## Ignore Child Clip Rect (SsPlayerWidgetのみ)
-ONにすると、描画基準枠外にアタッチされた子ウィジェットをクリップしません。  
