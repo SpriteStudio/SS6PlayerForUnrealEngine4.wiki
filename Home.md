@@ -99,7 +99,6 @@ https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCod
 #### HUDに利用する
  - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
  - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
- - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
  - （HUDサポートはUE4の古いバージョンに対応して実装されたものです。現在はUMGでの利用を推奨します）
 
 ### <a name="sample_program">サンプルプログラム
