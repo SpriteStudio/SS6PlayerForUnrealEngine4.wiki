@@ -103,7 +103,7 @@ https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCod
 
 ### <a name="sample_program">サンプルプログラム
 
-- `samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
+- `samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、UMG利用等のサンプルプロジェクトが入っていますので参考にしてください。
 
 ## <a name="notice">ご注意
 ### 使用可能なアトリビュートについて  
