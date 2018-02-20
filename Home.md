@@ -18,7 +18,7 @@ OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合�
 - 以前のバージョンに対応したプレイヤーについては[GitHubの過去Tag](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/releases)から取得してください。
 - 基本的に最新バージョンに対応して行きたいと思いますが、Preview版はリリース版での仕様変更が発生する可能性がありますので対応外とさせていただきます。ご了承ください。  
 
-## （重要）SpriteStudio6.0のマスク、メッシュ・ボーン機能、マスク機能の対応について  
+## （重要）SpriteStudio6.0のマスク、メッシュ・ボーン機能の対応について  
 SS6PlayerForUE4 Ver1.1.0ではSpriteStudio6.0で搭載されたメッシュ・ボーン機能に対応しました。  
 マスク機能については今後のバージョンアップで対応予定です。  
   
