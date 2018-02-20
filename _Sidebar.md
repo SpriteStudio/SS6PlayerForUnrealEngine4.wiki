@@ -20,7 +20,6 @@
 - [アニメーションのインポート](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#how_to_import)
 - [アニメーションの再生](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#how_to_play)
 - [サンプル](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#sample_program)
-- [リファレンス](http://historia.co.jp/spritestudio)
 
 ### [ご注意](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/home#notice)
 ### [お問い合わせ](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/#inquiry)
