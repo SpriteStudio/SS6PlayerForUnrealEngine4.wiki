@@ -26,7 +26,7 @@ SS6PlayerForUE4 Ver1.1.0ではSpriteStudio6.0で搭載されたメッシュ・�
 ## <a name="tutorial">チュートリアル
 
 導入手順から、基本的な使い方、まで一通りの情報が下記のリンク先に詳しく書かれています。  
-- [SS5PlayerForUE4の導入方法(SS6Pも同様です)](http://www.webtech.co.jp/help/ja/spritestudio/guide/output/unrealengine4/)  
+- [SS6PlayerForUE4の導入方法(ヘルプセンター)](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unrealengine4/)  
 - [Blueprintのリファレンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/BluePrint%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)  
 - [SsPlayerコンポーネントのリファレンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/Component-%7C-Widget%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)  
 - [ヒストリア様のSpriteStudio記事一覧(SS5Pの情報ですが参考になります)](http://historia.co.jp/?s=SpriteStudio)  </a>
