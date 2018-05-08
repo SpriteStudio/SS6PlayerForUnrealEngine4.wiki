@@ -1,6 +1,6 @@
 ==========================================================
 
-# SS6Player for Unreal Engine 4 v1.1.0
+# SS6Player for Unreal Engine 4 v1.2.0
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==========================================================
