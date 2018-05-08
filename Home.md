@@ -28,7 +28,7 @@ SS6PlayerForUE4 Ver1.2.0でSpriteStudio6.0で搭載されたマスク機能に�
 導入手順から、基本的な使い方、まで一通りの情報が下記のリンク先に詳しく書かれています。  
 - [SS6PlayerForUE4の導入方法(ヘルプセンター)](http://www.webtech.co.jp/help/ja/spritestudio/guide/output6/unrealengine4/)  
 - [Blueprintのリファレンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/BluePrint%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)  
-- [SsPlayerコンポーネントのリファレンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/Component-%7C-Widget%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)  
+- [SsPlayerコンポーネントのリファレンス](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/Component%E3%80%81Widget%E3%83%97%E3%83%AD%E3%83%91%E3%83%86%E3%82%A3%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)  
 - [ヒストリア様のSpriteStudio記事一覧(SS5Pの情報ですが参考になります)](http://historia.co.jp/?s=SpriteStudio)  </a>
 - 既存プロジェクトのSS6PlayerForUE4の更新方法は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/17)    
 - [再インポートの方法はこちら](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/issues/7)を参照してください。  
