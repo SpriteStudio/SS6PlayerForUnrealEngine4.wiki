@@ -15,7 +15,7 @@ SsPlayerComponentでは、SkeletalMesh等と同様に、アニメーションの
 ## オフスクリーン描画
 インポートしたSsProjectアセットをアセットビューアで見たとき、及び、Component/UMGともにOffScreenモードで描画する際の描画方法です。  
 一旦RenderTargetに対して描画し、その結果をテクスチャとして3Dシーンでの板ポリやUMG上へ利用します。  
-この方法では、SpriteStudioの全機能が正しく反映されます。  
+この方法では、SpriteStudioの全ての描画モードが正しく反映されます。  
 但し、最終描画結果が半透明となる場合、その半透明合成自体はUE4上のアルファブレンド扱いとなり、SpriteStudioと同等の半透明合成とはなりませんので注意して下さい。
 
 ## Component描画
