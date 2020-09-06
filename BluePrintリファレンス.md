@@ -6,10 +6,20 @@
 Play はアニメーション名，Play by Index はインデックスで指定します。  
 この引数で設定した各項目は、再生開始後にも変更が可能です。  
 ループ回数分の再生を終了した場合、アニメーションの最終フレームの状態で停止します。  
+通常は名前指定での使用を推奨します。インデックスはsspjの更新によって順番が変わってしまう可能性があります。  
+
+# Play Sequence / Play Sequence By Index
+シーケンスの再生を行います。  
+シーケンスはループや終端での処理方法を含むため、ループや往復再生の指定は出来ません。  
+また、負値の再生速度を指定しての逆再生も出来ません。  
+タイプが「最終フレームを維持」の場合でも、見た目が変化しないまま再生が続いているものと見做し、OnSsEndPlayは呼び出されません。
 
 # Get Playing Animation Name / Get Playing Animation Index
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_2_getplayinganimationname.png)  
 現在再生中の アニメーション名 / インデックス を取得します。  
+
+# Get Playing Sequence Name / Get Playing Sequence Index
+現在再生中の シーケンス名 / インデックス を取得します。
 
 # Pause / Resume
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_3_pause_resume.png)  
@@ -19,9 +29,20 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_4_isplaying.png)  
 現在、アニメーションを再生中かどうかを取得します。  
 
+# Is Playing Sequence
+現在、シーケンスを再生中かどうかを取得します。  
+
 # Get Num Anim Packs / Get Num Animations / Get Num Animations by Index
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_5_getnumanimpacks.png)  
 セットされているSsProjectアセットに含まれているアニメーション数を取得します。  
+
+# Get Num Sequence Packs / Get Num Sequences / Get Num Sequences By Index
+セットされているSsProjectアセットに含まれているシーケンス数を取得します。
+
+# Get Sequence Index By Id
+シーケンスIDからシーケンスインデックスを取得します。  
+UE4上では名前にFName型を使用して実装しているため、シーケンスIDを使用するメリットは少ないです。  
+それでもシーケンスIDからシーケンスを参照したい場合には、この関数を用いてインデックスを取得して利用して下さい。  
 
 # Get Play Frame / Set Play Frame
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_6_getplayframe.png)  
