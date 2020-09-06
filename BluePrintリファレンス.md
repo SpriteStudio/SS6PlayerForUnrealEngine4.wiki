@@ -20,6 +20,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 現在再生中の アニメーション名 / インデックス を取得します。  
 
 # Get Playing Sequence Name / Get Playing Sequence Index
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_2_2_getplayingsequencename.png)  
 現在再生中の シーケンス名 / インデックス を取得します。
 
 # Pause / Resume
@@ -31,6 +32,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 現在、アニメーションを再生中かどうかを取得します。  
 
 # Is Playing Sequence
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_4_2_isplayingsequence.png)  
 現在、シーケンスを再生中かどうかを取得します。  
 
 # Get Num Anim Packs / Get Num Animations / Get Num Animations by Index
@@ -38,11 +40,14 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 セットされているSsProjectアセットに含まれているアニメーション数を取得します。  
 
 # Get Num Sequence Packs / Get Num Sequences / Get Num Sequences By Index
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_5_2_getnumsequencepacks.png)  
 セットされているSsProjectアセットに含まれているシーケンス数を取得します。
 
 # Get Sequence Index By Id
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_5_3_getsequenceindexbyid.png)  
 シーケンスIDからシーケンスインデックスを取得します。  
 シーケンスIDとは、SpriteStudioの「シーケンスエディタ」上で「番号」として表示されている任意の数値です。  
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_5_4_sequence_id.png)  
 UE4上では名前にFName型を使用して実装しているため、シーケンスIDを使用するメリットは少ないです。  
 それでもシーケンスIDからシーケンスを参照したい場合には、この関数を用いてインデックスを取得して利用して下さい。  
 
