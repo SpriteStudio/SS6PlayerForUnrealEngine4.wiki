@@ -9,6 +9,7 @@ Play はアニメーション名，Play by Index はインデックスで指定�
 通常は名前指定での使用を推奨します。インデックスはsspjの更新によって順番が変わってしまう可能性があります。  
 
 # Play Sequence / Play Sequence By Index
+![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/8_1_2_playsequence.png)  
 シーケンスの再生を行います。  
 シーケンスはループや終端での処理方法を含むため、ループや往復再生の指定は出来ません。  
 また、負値の再生速度を指定しての逆再生も出来ません。  
