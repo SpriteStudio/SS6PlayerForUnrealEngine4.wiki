@@ -111,15 +111,15 @@ https://docs.unrealengine.com/latest/JPN/Programming/Development/ManagingGameCod
 ## <a name="notice">ご注意
 ### 使用可能なアトリビュートについて  
 SpriteStudio上で使用できるアトリビュートだけ表示するには、リポジトリの直下に含まれる「plugins」フォルダを「マイドキュメント\SpriteStudio」にコピーしてください。  
-プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
-- SS6PlayerForUnrealEngine4
- 
-使用できるアトリビュートの詳細は互換性一覧を確認してください。  
-[OPTPiX SpriteStudio 互換性の比較表 SS6PlayerForUnrealEngine4](
-https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
+プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。  
 
- - 制限について  
-[こちらのページを参照してください。■TIPS/制限事項](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/TIPS-%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
+- SS6PlayerForUnrealEngine4  
+  使用できるアトリビュートの詳細は互換性一覧を確認してください。  
+  [OPTPiX SpriteStudio 互換性の比較表 SS6PlayerForUnrealEngine4](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
+- 設定をカスタマイズする方法  
+  [プレイヤー設定のカスタム手順](CustomizePlayerSettingsFile) を参照してください。
+- 制限について  
+  [こちらのページを参照してください。■TIPS/制限事項](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/TIPS-%E5%88%B6%E9%99%90%E4%BA%8B%E9%A0%85)
 
 ## <a name="inquiry">お問い合わせ
 
