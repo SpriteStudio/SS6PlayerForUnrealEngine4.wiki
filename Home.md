@@ -1,6 +1,6 @@
 ==========================================================
 
-# SS6Player for Unreal Engine 4 v1.2.0
+# SS6Player for Unreal Engine
 
 Copyright © CRI Middleware Co., Ltd.
 
@@ -14,7 +14,7 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Unreal En
 OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)を使用してください。  
   
 
-## <a name="supported_ue4_version">対応している Unreal Engine 4 のバージョン
+## <a name="supported_ue4_version">対応している Unreal Engine のバージョン
 
 - ビルド済みプラグインは、Windows版に対応しています。（Mac版はソースコードのみの提供となりました）
 - プラグイン、ソースコードの対応バージョンについては[README](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/blob/master/README.md)を確認してください。
