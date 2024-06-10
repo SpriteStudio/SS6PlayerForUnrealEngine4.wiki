@@ -7,11 +7,11 @@ Copyright © CRI Middleware Co., Ltd.
 ==========================================================
 ## 概要
 
-OPTPiX SpriteStudio 6 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
+OPTPiX SpriteStudio 6 以降で制作したアニメーションデータを Unreal Engine 上で再生するためのプログラムです。  
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/UESS1.png)  
 ![画像](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/wiki/image/UESS2.png)  
 プラグイン形式で提供しています。  
-OPTPiX SpriteStudio 6専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)を使用してください。  
+OPTPiX SpriteStudio 6 のデータ専用です。OPTPiX SpriteStudio 5を使用する場合は[SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)を使用してください。  
   
 
 ## <a name="supported_ue4_version">対応している Unreal Engine のバージョン
