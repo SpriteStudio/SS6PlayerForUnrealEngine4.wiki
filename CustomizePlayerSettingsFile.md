@@ -4,6 +4,7 @@
 
 1. GitHubからダウンロードする。
    - [masterブランチにある設定ファイル](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/blob/master/plugins/player_settings/SS6PlayerForUnrealEngine4.ss-playersettings)
+   - [developブランチ(最新)の設定ファイル](https://github.com/SpriteStudio/SS6PlayerForUnrealEngine4/blob/develop/plugins/player_settings/SS6PlayerForUnrealEngine.ss-playersettings)
 2. OPTPiX SpriteStudio のインストール先から取得
    - インストール先フォルダにある player_settings フォルダ内の SS6PlayerForUnrealEngine4.ss-playersettings ファイルをコピーする。
 
